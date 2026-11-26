@@ -1,0 +1,8 @@
+{
+  "layout": "ttt-main",
+  "workspace.panels": [
+    "files"
+  ],
+  "sidebar.width": 300,
+  "sidebar.collapsed": false
+}

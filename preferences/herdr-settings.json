@@ -1,0 +1,19 @@
+{
+  "zoom": 1,
+  "sounds": {
+    "enabled": false
+  },
+  "font_ligatures": true,
+  "terminal_line_height": 1,
+  "terminal_cell_width": 1,
+  "terminal_scroll_speed": 1,
+  "minimum_contrast": 1.0,
+  "telemetry": false,
+  "font": "JetBrains Mono",
+  "font_size": 13.0,
+  "font_weight": 400,
+  "font_weight_bold": 700,
+  "copy_on_select": false,
+  "option_as_alt": "auto",
+  "theme": "ghostty-standalone"
+}

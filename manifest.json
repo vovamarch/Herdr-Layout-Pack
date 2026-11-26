@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "created": "2026-11-26",
+  "preferred_layout": "ttt-main",
+  "versions": {
+    "herdr-app": "0.1.18",
+    "herdr-core": "0.1.22",
+    "ttt": "1.13.0"
+  },
+  "mods": [
+    "activity",
+    "agent-pane",
+    "enable-files",
+    "files-editor",
+    "files-workspace",
+    "open-vscode",
+    "ttt-files",
+    "ttt-tabs"
+  ],
+  "optional_disabled_mods": [
+    "herdr-nvim",
+    "herdr-nvim-header"
+  ],
+  "upstreams": {
+    "activity": "https://github.com/yama-lei/herdr-editor-layout",
+    "open-vscode": "https://github.com/CacaoRick/herdr-open-vscode",
+    "ttt-tabs": "https://github.com/cha2maru/herdr-ttt",
+    "herdr-nvim": "https://github.com/ChmaraX/herdr-nvim",
+    "ttt": "https://github.com/eugenioenko/ttt"
+  },
+  "local_customizations": [
+    "agent-pane: plain terminal splits",
+    "files-editor",
+    "files-workspace",
+    "ttt-files",
+    "ttt-tabs: file routing and colours",
+    "enable-files"
+  ],
+  "ttt_release_checksums": {
+    "checksums.txt": "00877525280cc233b43b01815a1c544184f1aff5ffb6b75250a52a051ec4caf4",
+    "ttt-android-arm64": "c074c62ba239465359b91f68740ffd400d5056fcc7a74feb9f5655e56909faca",
+    "ttt-darwin-amd64": "f26913e21c615960d4e12cffb76245a7c325c16c9f71e82eb629f7df4ba4664f",
+    "ttt-darwin-arm64": "1f1ad4cce2dde4b7307650ff18af430570900477b7acc3530ca816c8137b3e0d",
+    "ttt-freebsd-amd64": "91dd6c55da7eee08ed5d9d9eaca78ffa0f0de00f882a8c9998a2e2c0df7828d0",
+    "ttt-freebsd-arm64": "dd7e0e397f6f8698c76ad5eed674955e3324b1ab73e62266580b1d077903fc4b",
+    "ttt-linux-amd64": "c1b66aa25b33f8dbe966c9d0b0cd8c2a198ae72e2df180dce294ba84e55b3d13",
+    "ttt-linux-arm64": "9183fce65ef4468a9d5b5671cd8499657a4a1c275c329eab8f9720bf9f37a463",
+    "ttt-windows-amd64.exe": "2af4c43bc3162fa8f0c59953eaf65354bdfb3721bbddbfd01021741c75b06f40",
+    "ttt-windows-arm64.exe": "3fefdfed9cfd7b6af95736f4ef2649fa70a4e2cef2936d315b896cf7b6856d56"
+  },
+  "excluded": [
+    "Configured agents and launchers",
+    "Runtime sessions, names and history",
+    "Authentication and credentials",
+    "Recent files, project roots and buffers",
+    "Machine connections",
+    "Caches, logs, backups, screenshots and compiled binaries"
+  ],
+  "package_type": "herdr-layout-pack",
+  "entry_layout": "ttt-main",
+  "import": "Herdr agent reads RECIPE.md and adds the layout pack; no standalone restore scripts."
+}

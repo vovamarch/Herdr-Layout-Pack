@@ -1,0 +1,209 @@
+{
+  "id": "root",
+  "cloned_from": {
+    "name": "agent-splits",
+    "version": "0.1.18"
+  },
+  "type": "row",
+  "children": [
+    {
+      "id": "sidebar",
+      "type": "column",
+      "children": [
+        {
+          "id": "brand",
+          "type": "block",
+          "content": {
+            "mod": "workspace-chrome"
+          },
+          "size": {
+            "px": 46.0
+          },
+          "window_drag": true
+        },
+        {
+          "id": "sidebar-lists",
+          "type": "column",
+          "children": [
+            {
+              "id": "spaces",
+              "type": "block",
+              "content": {
+                "mod": "spaces"
+              },
+              "size": {
+                "weight": 1.0
+              },
+              "min": 90.0
+            },
+            {
+              "id": "agents",
+              "type": "block",
+              "content": {
+                "mod": "agents"
+              },
+              "size": {
+                "weight": 1.0
+              },
+              "min": 90.0
+            }
+          ]
+        },
+        {
+          "id": "sidebar-footer",
+          "type": "block",
+          "content": {
+            "mod": "workspace-chrome",
+            "props": {
+              "footer": true
+            }
+          },
+          "size": {
+            "px": 69.0
+          }
+        }
+      ],
+      "size": {
+        "px": 268.0
+      },
+      "min": 44.0,
+      "max": 480.0,
+      "background": "chrome",
+      "resizable": false
+    },
+    {
+      "id": "work",
+      "type": "column",
+      "children": [
+        {
+          "id": "tabs",
+          "type": "block",
+          "content": {
+            "mod": "tabs"
+          },
+          "size": {
+            "px": 42.0
+          },
+          "window_drag": true
+        },
+        {
+          "id": "work-body",
+          "type": "row",
+          "children": [
+            {
+              "id": "main",
+              "type": "block",
+              "content": {
+                "tab": "active",
+                "pane": {
+                  "header": {
+                    "content": {
+                      "mod": "agent-pane",
+                      "props": {}
+                    },
+                    "reveal": "always",
+                    "height": 30.0,
+                    "position": "top"
+                  },
+                  "background": "background",
+                  "border": {
+                    "width": 1.0,
+                    "color": "border"
+                  },
+                  "focus": {
+                    "width": 1.0,
+                    "color": "accent"
+                  },
+                  "radius": 10.0,
+                  "gap": 8.0,
+                  "lone": true
+                }
+              }
+            },
+            {
+              "id": "panel",
+              "type": "column",
+              "children": [
+                {
+                  "id": "panel-body",
+                  "type": "stack",
+                  "children": [
+                    {
+                      "id": "files",
+                      "type": "block",
+                      "content": {
+                        "mod": "herdr-nvim",
+                        "props": {
+                          "replaces": {
+                            "mod": "files-workspace"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "id": "changes",
+                      "type": "block",
+                      "content": {
+                        "mod": "changes"
+                      }
+                    }
+                  ],
+                  "active": "files"
+                }
+              ],
+              "size": {
+                "px": 300.0
+              },
+              "min": 220.0,
+              "max": 600.0,
+              "hidden": false
+            }
+          ],
+          "padding": 8.0,
+          "gap": 8.0
+        },
+        {
+          "id": "status",
+          "type": "block",
+          "content": {
+            "mod": "workspace-status"
+          },
+          "size": {
+            "px": 28.0
+          }
+        }
+      ],
+      "resizable": false
+    }
+  ],
+  "background": "canvas",
+  "theme": "ghostty-standalone",
+  "terminal_padding": [
+    2.0,
+    2.0
+  ],
+  "terminal_opacity": 1.0,
+  "divider": {
+    "width": 1.0,
+    "color": "border"
+  },
+  "floating": [
+    {
+      "id": "herdr-nvim-sync",
+      "content": {
+        "mod": "herdr-nvim",
+        "props": {
+          "role": "sync"
+        }
+      },
+      "edge": "bottom",
+      "align": "end"
+    }
+  ],
+  "titlebar": "none",
+  "traffic_lights": [
+    12.0,
+    16.0
+  ],
+  "preview": "layouts/neovim.png"
+}

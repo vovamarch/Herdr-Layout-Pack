@@ -1,0 +1,27 @@
+{
+  "place": "none",
+  "title": "Files workspace",
+  "focusable": true,
+  "cloned_from": {
+    "name": "files-editor",
+    "version": "personal"
+  },
+  "palette": [
+    {
+      "title": "Files: Open folder",
+      "command": "files-workspace.open-folder"
+    },
+    {
+      "title": "Files: Quick open",
+      "command": "files-workspace.quick-open"
+    },
+    {
+      "title": "Files: Save current file",
+      "command": "files-workspace.save"
+    },
+    {
+      "title": "Files: Reveal current file",
+      "command": "files-workspace.reveal"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "name": "markdown-preview",
+    "displayName": "Markdown Preview",
+    "version": "0.1.0",
+    "enabled": true,
+    "permissions": {
+      "panel.editor": true,
+      "commands": true,
+      "editor.read": true,
+      "network.http": false
+    },
+    "grantsVersion": 2
+  }
+]
